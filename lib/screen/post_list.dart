@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:quizf/models/post.dart';
 import 'post_detail.dart';
+import 'login_page.dart';
 
 class PostList extends StatelessWidget {
  const PostList({super.key});
@@ -9,8 +10,21 @@ class PostList extends StatelessWidget {
  Widget build(BuildContext context) {
   return Scaffold(
     appBar: AppBar(
-      title: const Text('Post List')
+      title: const Text('hello there!'),
+      actions: [
+          IconButton(
+            icon: Icon(Icons.logout, color: Colors.white),
+            onPressed: () {
+              Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(builder: (context) => LoginPage()),
+              );
+            },
+          ),
+        ],
     ),
+
+    
     body: ListView.separated(
        padding: const EdgeInsets.all(16),
         itemCount: dummyPosts.length,

@@ -37,7 +37,7 @@ class PostDetailScreen extends StatelessWidget {
             ),
             SizedBox(height: 12),
             Text('Comments', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
-            ...post.comments.map((comment) => Padding(
+              ...post.comments.map((comment) => Padding(
               padding: const EdgeInsets.symmetric(vertical: 4.0),
               child: Text('@ ${comment}'),
             )),

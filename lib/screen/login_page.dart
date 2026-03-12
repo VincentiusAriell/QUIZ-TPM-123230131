@@ -44,7 +44,7 @@ void _login() {
     );
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => const PostList()),
+      MaterialPageRoute(builder: (context) => PostList()),
     );
   } else {
     ScaffoldMessenger.of(context).showSnackBar(
