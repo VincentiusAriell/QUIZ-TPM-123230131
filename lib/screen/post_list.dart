@@ -13,7 +13,7 @@ class PostList extends StatelessWidget {
       title: const Text('hello there!'),
       actions: [
           IconButton(
-            icon: Icon(Icons.logout, color: Colors.white),
+            icon: Icon(Icons.logout, color: const Color.fromARGB(255, 0, 0, 0)),
             onPressed: () {
               Navigator.pushReplacement(
                 context,
